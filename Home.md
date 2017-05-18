@@ -1,3 +1,3 @@
 # Tutturizer
 
-Unfortunately, bookmarklets cannot be placed under this Wiki system.
+https://skhrshin.github.io/tutturizer/
